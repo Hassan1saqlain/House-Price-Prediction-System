@@ -2,7 +2,7 @@
 
 A C# machine learning project that uses ML.NET to predict median housing values in California based on historical housing and demographic data. The project demonstrates an end-to-end regression workflow, from loading and preparing data to training and evaluating a baseline model.
 
-**Project status:** In development — data preparation, model training and evaluation implemented through Lesson 5.
+**Project status:** In development — data preparation, model training and evaluation implemented.
 
 ## Features
 
